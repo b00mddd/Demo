@@ -1,0 +1,108 @@
+{
+    "version": 1,
+    "name": "inputcontrols",
+    "maps": [
+        {
+            "name": "frog",
+            "id": "efe4498d-de68-4792-ab94-ed666255d6ea",
+            "actions": [
+                {
+                    "name": "jump",
+                    "type": "Button",
+                    "id": "f45f15c2-a18a-4d4c-80d6-fecf8f39ed3a",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Tap",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "longjump",
+                    "type": "Button",
+                    "id": "dad58f67-40ab-4655-94dd-c4514e64f5db",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "Hold",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "touchposition",
+                    "type": "Value",
+                    "id": "62da2fa8-ecaf-4afd-a64b-e50921cca4d6",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "3503772f-42ab-4c00-83ed-3274d2fa2903",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "acf1c0a8-9cea-4fc1-ac08-fa7d617320f9",
+                    "path": "<Touchscreen>/Press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "4c54640d-ce56-4712-beb0-5551a50030d9",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "longjump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e9fca7c3-15bc-454d-9dcd-4fcdc60d9b14",
+                    "path": "<Touchscreen>/Press",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "longjump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7b6e731d-458b-484b-80dc-a7c383fab5ab",
+                    "path": "<Touchscreen>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "touchposition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "85598eea-2fad-4650-a893-f5625e65555e",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "touchposition",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
