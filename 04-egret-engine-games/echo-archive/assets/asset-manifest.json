@@ -1,0 +1,62 @@
+{
+  "title": [
+    { "file": "title-cover.png", "use": "标题画面全屏像素封面（一周目）", "size": "320x180" },
+    { "file": "title-cover-loop2.png", "use": "标题画面全屏像素封面（二周目日食十二门）", "size": "320x180" }
+  ],
+  "characters": [
+    { "file": "player.png", "use": "玩家手工精绘像素图（保留）", "size": "32x32" },
+    { "file": "nefertari-hero.png", "use": "奈芙蒂蒂世界内精灵", "size": "32x48" },
+    { "file": "tutankhamun-hero.png", "use": "少年王图坦卡蒙世界内精灵", "size": "32x48" },
+    { "file": "scribe-meri-hero.png", "use": "书记官梅里世界内精灵", "size": "32x48" },
+    { "file": "anubis-hero.png", "use": "阿努比斯世界内精灵", "size": "32x48" },
+    { "file": "nefertari-portrait.png", "use": "奈芙蒂蒂金框对话肖像", "size": "64x96" },
+    { "file": "tutankhamun-portrait.png", "use": "少年王图坦卡蒙金框对话肖像", "size": "64x96" },
+    { "file": "scribe-meri-portrait.png", "use": "书记官梅里金框对话肖像", "size": "64x96" },
+    { "file": "anubis-portrait.png", "use": "阿努比斯金框对话肖像", "size": "64x96" }
+  ],
+  "tools": [
+    "tool-brush.png",
+    "tool-ruler.png",
+    "tool-lamp.png",
+    "tool-compass.png",
+    "tool-papyrus.png"
+  ],
+  "glyphs": [
+    "glyph-ankh.png",
+    "glyph-eye.png",
+    "glyph-scarab.png",
+    "glyph-lotus.png",
+    "glyph-crook.png"
+  ],
+  "artifactStates": [
+    { "file": "artifact-sealed.png", "use": "未调查石碑文物" },
+    { "file": "artifact-cracked.png", "use": "外壳裂开石碑文物" },
+    { "file": "artifact-revealed.png", "use": "复原揭示石碑文物" },
+    { "file": "artifact-orb-sealed.png", "use": "未调查圣球文物" },
+    { "file": "artifact-orb-cracked.png", "use": "外壳裂开圣球文物" },
+    { "file": "artifact-orb-revealed.png", "use": "复原揭示圣球文物" }
+  ],
+  "props": [
+    { "file": "gate-signal.png", "use": "前进线金色信号塔门", "size": "32x64" },
+    { "file": "gate-return.png", "use": "回溯线青绿时空塔门", "size": "32x64" },
+    { "file": "gate-false.png", "use": "假出口扭曲幻象塔门", "size": "32x64" },
+    { "file": "sunstone-dark.png", "use": "未点亮太阳石", "size": "32x32" },
+    { "file": "sunstone-lit.png", "use": "已点亮太阳石", "size": "32x32" },
+    { "file": "prop-observatory.png", "use": "金字塔日晷观测台", "size": "48x28" },
+    { "file": "prop-secret.png", "use": "隐藏王室密卷匣", "size": "28x28" },
+    { "file": "prop-brazier.png", "use": "青铜三足火盆", "size": "24x32" },
+    { "file": "prop-tablet.png", "use": "环境叙事铭文残柱", "size": "32x32" },
+    { "file": "prop-rift.png", "use": "二周目时空裂隙（显影之眼）", "size": "32x32" },
+    { "file": "ornament-scarab.png", "use": "展翼圣甲虫太阳纹徽章", "size": "48x22" },
+    { "file": "ornament-lotus.png", "use": "纸草莲花金线分隔饰", "size": "64x12" }
+  ],
+  "scenes": [
+    { "file": "egypt-dusk.png", "use": "顶视角暮沙纹理背景", "size": "640x360" },
+    { "file": "egypt-night.png", "use": "顶视角回溯夜色背景", "size": "640x360" },
+    { "file": "amarna-courtyard.png", "use": "第二幕阿玛尔纳孤日废都背景", "size": "640x360" },
+    { "file": "kv-tomb.png", "use": "第三幕帝王谷无名少年陵背景", "size": "640x360" },
+    { "file": "archive-room.png", "use": "顶视角档案库背景", "size": "640x360" },
+    { "file": "sun-terrace.png", "use": "顶视角太阳神庙背景", "size": "640x360" },
+    { "file": "nameless-gallery.png", "use": "隐藏终章无名者壁廊背景", "size": "640x360" }
+  ]
+}
