@@ -1,0 +1,20 @@
+{
+  "name": "egret-first-game",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "esbuild main.mjs --bundle --format=esm --minify --outfile=game.js --watch --serve=127.0.0.1:8000 --servedir=.",
+    "build": "node build.mjs",
+    "preview": "esbuild --serve=127.0.0.1:8001 --servedir=dist"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "version": "7.0.6",
+  "dependencies": {
+    "@egret/engine": "https://github.com/cnedwin/Egret_rebuild/releases/download/v7.0.6/egret-engine-7.0.6.tgz"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
